@@ -50,7 +50,8 @@ export function initScrollChrome() {
   }, { passive: true });
 
   toTop?.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
+    if (window.__lenis) window.__lenis.scrollTo(0);
+    else window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
   });
 
   update();

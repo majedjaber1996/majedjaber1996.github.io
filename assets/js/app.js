@@ -8,6 +8,7 @@
 
 import { render } from './bind.js';
 import * as ui from './ui.js';
+import * as motion from './motion.js';
 import { getLocale, initLanguage, localizeData, translateDocument } from './i18n.js';
 
 /* ---------- which fragment gets which data ---------- */
@@ -129,6 +130,11 @@ async function boot() {
   ui.initCopyEmail();
   ui.initScrollSpy();
   ui.honourHash();
+
+  motion.initHeroNetwork();
+  motion.initSkillGraph(data.skills);
+  motion.initScrollEffects();
+  motion.initCardGlow();
 
   document.body.dataset.ready = 'true';
 }
