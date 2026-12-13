@@ -12,6 +12,16 @@
     "topics": ["PCAP analysis", "Network forensics", "IDS", "Secured channels", "Python"]
   },
   {
+    "title": "Algorithms and Data Structures",
+    "summary": "Course on designing and analysing algorithms and choosing the right data structure.",
+    "topics": ["Complexity", "Sorting & Searching", "Trees", "Graphs", "Dynamic Programming"]
+  },
+  {
+    "title": "Generative AI (GenAI)",
+    "summary": "Course on how generative models work and how to build applications with them.",
+    "topics": ["LLMs", "Prompt Engineering", "RAG", "AI Agents", "Model Evaluation"]
+  },
+  {
     "title": "Private Tutoring",
     "org": "Independent",
     "summary": "One-to-one teaching for students and junior developers.",

@@ -15,21 +15,6 @@
     "tags": ["Python", "PyTorch", "GNN", "Knowledge Graphs", "LLMs"]
   },
   {
-    "role": "Cybersecurity R&D Engineer",
-    "org": "Expleo",
-    "place": "France",
-    "start": "2025",
-    "end": "2026",
-    "current": false,
-    "summary": "Research and development on digital forensics for connected and autonomous vehicles.",
-    "points": [
-      "Neuro-symbolic forensic reasoning over in-vehicle network traces",
-      "Ontology-driven incident interpretation aligned with ISO frameworks",
-      "Automotive attack detection on CAN / Ethernet telemetry"
-    ],
-    "tags": ["Digital Forensics", "Ontologies", "Neo4j", "Automotive", "ISO 21434"]
-  },
-  {
     "role": "PhD Researcher & Data Engineer",
     "org": "Université de Strasbourg (ICube) & EPITA",
     "place": "Strasbourg / Paris, France",
